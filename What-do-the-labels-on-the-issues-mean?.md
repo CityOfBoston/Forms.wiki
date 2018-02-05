@@ -2,7 +2,7 @@ This explains what the labels on the forms issues mean.
 
 ### Light Blue labels with black text
 
-These forms indicate which department each form belongs to. This is useful to group for institutional tracking
+* These forms indicate which department each form belongs to. This is useful to group for institutional tracking
 
 ### Dark Red with white text
 
