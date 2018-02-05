@@ -24,9 +24,17 @@ These tags indicate what type of form this is. This was the first attempt to gro
 
 ### Dark Green with White Text -- Internal vs. External 
 
-* [External form](https://github.com/CityOfBoston/Forms/labels/External%20Form)] -- These are forms that the public fills out. They generally live in Boston.gov. 
-* [Internal form]https://github.com/CityOfBoston/Forms/labels/Internal%20Form -- These are forms for City employees. These usually live in hub.boston.gov.
+* [External form](https://github.com/CityOfBoston/Forms/labels/External%20Form) -- These are forms that the public fills out. They generally live in Boston.gov. 
+* [Internal form](https://github.com/CityOfBoston/Forms/labels/Internal%20Form) -- These are forms for City employees. These usually live in hub.boston.gov.
 
+### Light Purple with black text
 
-* Purple (Live - OC) -- These are forms that have been made live via the Opencounter project. 
-* Aqua (Part of Hanson / Opencounter) -- These are forms that are scoped as part of the Hanson / Opencounter project. This project's fate is in question, so it would be good to revisit these eventually. 
+* [Live - OC](https://github.com/CityOfBoston/Forms/labels/Live%20-%20OC) -- These are forms that have been made live via the Opencounter project. They are all closed, indicating they are live on boston.gov. 
+
+### Aqua with white text 
+
+* [Part of Hanson / Opencounter](https://github.com/CityOfBoston/Forms/labels/Part%20of%20Hanson%20%2F%20Opencounter) -- These are forms that are scoped as part of the Hanson / Opencounter project. This project's fate is in question, so it would be good to revisit these eventually. 
+
+### Royal Blue with White Text
+
+* [Involves Payment](https://github.com/CityOfBoston/Forms/labels/Involves%20Payment) -- These forms all involve a payment of some sort. For some that is a large fee, for others it's only $5 for basic processing. If we could hook up a stable payment processor to a basic forms tool, this would be a great area to focus on digitizing services. 
