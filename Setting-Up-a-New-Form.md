@@ -4,7 +4,7 @@ We use SeamlessDocs slightly differently than most of their clients, with severa
 
 This is important bother for personal tracking/productivity, but to keep an overall database. If we move onto a new system, it's important to have a place that tracks both the form locations and history as well as the contact information and meta-information associated with each form. 
 
-1. Create a new issue in [this forms repo](https://github.com/CityOfBoston/Forms/issues) and apply all the appropriate labels. 
+1. Create a new issue in [this forms repo](https://github.com/CityOfBoston/Forms/issues) and apply all the [appropriate labels](https://github.com/CityOfBoston/Forms/wiki/What-do-the-labels-on-the-issues-mean%3F). 
 2. Drop that issue as a card in the overall [github project](https://github.com/orgs/CityOfBoston/projects/5)
 
 ## Creating form
